@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <dealer>
+    <dealer_id>D001</dealer_id>
+    <dealer_name>CarCatalog Demo Motors</dealer_name>
+    <website>https://www.demomotors.co.uk</website>
+    <phone>01234 567890</phone>
+  </dealer>
+  <generated_at>2026-06-24T12:00:00Z</generated_at>
+  <vehicle_count number="true">3</vehicle_count>
+  <vehicles>
+    <stock_id>STK001</stock_id>
+    <registration>Pk19uyl</registration>
+    <vin>WBA12345678901234</vin>
+    <make>Land Rover</make>
+    <model>Range Rover Sport</model>
+    <derivative>3.0 SD V6 HSE Dynamic Auto 4WD </derivative>
+    <year number="true">2019</year>
+    <price number="true">18995</price>
+    <mileage number="true">69000</mileage>
+    <fuel_type string="true"/>
+    <transmission>Automatic</transmission>
+    <colour string="true"/>
+    <body_type>Suv</body_type>
+    <doors null="true"/>
+    <status>active</status>
+    <description>Excellent condition with full service history. Cat n, white, doors 5, diesel, mot 04/06/27</description>
+    <images>https://dealer.co.uk/images/STK001_1.jpg</images>
+    <images>https://dealer.co.uk/images/STK001_2.jpg</images>
+    <images>https://dealer.co.uk/images/STK001_3.jpg</images>
+  </vehicles>
+  <vehicles>
+    <stock_id>STK002</stock_id>
+    <registration>Oy22kzx</registration>
+    <vin>WAU12345678901234</vin>
+    <make>Toyota</make>
+    <model string="true"/>
+    <derivative>2.5 VVT 18.1kWh Dynamic CVT 4WD</derivative>
+    <year number="true">2021</year>
+    <price number="true">18995</price>
+    <mileage number="true">28000</mileage>
+    <fuel_type string="true"/>
+    <transmission>Automatic</transmission>
+    <colour string="true"/>
+    <body_type string="true"/>
+    <doors number="true">5</doors>
+    <status>active</status>
+    <description>Excellent condition with full service history. model rav4, Cat n, grey, body suv seats 5, petrol plug in hybrid, mot check</description>
+    <images>https://dealer.co.uk/images/STK002_1.jpg</images>
+    <images>https://dealer.co.uk/images/STK002_2.jpg</images>
+  </vehicles>
+</root>
